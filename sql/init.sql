@@ -1,0 +1,2 @@
+-- Bu proje migration tabanlı çalışacak şekilde güncellendi.
+-- Şema kurulumu için sql/init.sql yerine npm run migrate:up kullan.

@@ -1,0 +1,41 @@
+{
+  "name": "node-postgres-swagger-api",
+  "version": "2.0.0",
+  "description": "Express + PostgreSQL + Swagger + JWT REST API starter",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node-pg-migrate -m migrations",
+    "migrate:create": "node-pg-migrate -m migrations create",
+    "migrate:up": "node-pg-migrate -m migrations up",
+    "migrate:down": "node-pg-migrate -m migrations down",
+    "seed:admin": "node scripts/seed-admin.js"
+  },
+  "keywords": [
+    "express",
+    "postgresql",
+    "swagger",
+    "rest-api",
+    "jwt"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "16.6.1",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.3",
+    "pg": "8.20.0",
+    "swagger-jsdoc": "6.2.8",
+    "swagger-ui-express": "5.0.1"
+  },
+  "devDependencies": {
+    "node-pg-migrate": "^8.0.3",
+    "nodemon": "3.1.10"
+  }
+}
